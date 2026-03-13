@@ -1,0 +1,16 @@
+{
+  "name": "animal-leg-counter",
+  "version": "1.0.0",
+  "main": "animal.js",
+  "scripts": {
+  "test": "jest"
+}
+,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
